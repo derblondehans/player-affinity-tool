@@ -140,3 +140,10 @@ Please respect the [Planets.nu Terms of Service](https://planets.nu/terms).
 ## Contributing
 
 Pull requests are welcome. For major changes, please open an issue first.
+
+---
+
+## Support
+
+If this project is useful to you, you can support its development through
+[GitHub Sponsors](https://github.com/sponsors/derblondehans).
